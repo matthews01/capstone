@@ -1,0 +1,24 @@
+{
+  "label_threshold": 2.0,
+  "prediction_threshold": 0.5,
+  "numeric_features": [
+    "rating",
+    "thumbs_up",
+    "char_len",
+    "word_count",
+    "emoji_count",
+    "stop_en_ratio",
+    "stop_sw_ratio",
+    "sheng_score",
+    "code_mix_score",
+    "is_exact_duplicate",
+    "is_near_duplicate",
+    "is_burst_day",
+    "is_sentiment_rating_deception",
+    "has_spam_pattern",
+    "is_sheng_like",
+    "is_code_mixed"
+  ],
+  "model_path": "reviewguard_clean_outputs\\reviewguard_baseline.pkl",
+  "clean_labeled_data": "reviewguard_clean_outputs\\reviews_clean_weak_labeled.csv"
+}
